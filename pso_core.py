@@ -64,8 +64,8 @@ DEFAULT_PARAMS = dict(
     w_schedule="fixed",    # "fixed" 또는 "ldiw"
     w_max=0.9,             # LDIW 시작값
     w_min=0.4,             # LDIW 끝값
-    boundary="clip",       # "clip", "clip_v0", "clip_reflect", "reflect"
-    v_max_ratio=None,      # None이면 속도 상한 없음, 숫자면 범위 × 비율
+    boundary="clip_v0",    # "clip", "clip_v0", "clip_reflect", "reflect" (일단 clip_v0로 고정, 근거 보강 예정)
+    v_max_ratio=None,      # None이면 속도 상한 없음, 숫자면 범위 × 비율 (일단 없음으로 고정, 근거 보강 예정)
 )
 
 SUCCESS_THRESHOLD = 1e-4   # f < 1e-4 이면 성공
