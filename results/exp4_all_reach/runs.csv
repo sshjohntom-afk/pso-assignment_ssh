@@ -1,0 +1,1501 @@
+condition,func,seed,first_round,all_round,inside_at_end
+기본값 (w0.5),sphere,0,13,39,30
+기본값 (w0.5),sphere,1,14,44,30
+기본값 (w0.5),sphere,2,13,40,30
+기본값 (w0.5),sphere,3,9,31,30
+기본값 (w0.5),sphere,4,12,40,30
+기본값 (w0.5),sphere,5,9,37,30
+기본값 (w0.5),sphere,6,11,42,30
+기본값 (w0.5),sphere,7,11,33,30
+기본값 (w0.5),sphere,8,11,29,30
+기본값 (w0.5),sphere,9,10,36,30
+기본값 (w0.5),sphere,10,14,37,30
+기본값 (w0.5),sphere,11,10,41,30
+기본값 (w0.5),sphere,12,14,37,30
+기본값 (w0.5),sphere,13,14,37,30
+기본값 (w0.5),sphere,14,5,39,30
+기본값 (w0.5),sphere,15,13,33,30
+기본값 (w0.5),sphere,16,15,34,30
+기본값 (w0.5),sphere,17,6,46,30
+기본값 (w0.5),sphere,18,12,49,30
+기본값 (w0.5),sphere,19,10,40,30
+기본값 (w0.5),sphere,20,14,35,30
+기본값 (w0.5),sphere,21,9,33,30
+기본값 (w0.5),sphere,22,12,36,30
+기본값 (w0.5),sphere,23,12,34,30
+기본값 (w0.5),sphere,24,11,34,30
+기본값 (w0.5),sphere,25,13,43,30
+기본값 (w0.5),sphere,26,6,33,30
+기본값 (w0.5),sphere,27,16,36,30
+기본값 (w0.5),sphere,28,14,40,30
+기본값 (w0.5),sphere,29,16,34,30
+기본값 (w0.5),sphere,30,12,33,30
+기본값 (w0.5),sphere,31,12,39,30
+기본값 (w0.5),sphere,32,12,34,30
+기본값 (w0.5),sphere,33,12,32,30
+기본값 (w0.5),sphere,34,15,36,30
+기본값 (w0.5),sphere,35,11,36,30
+기본값 (w0.5),sphere,36,9,34,30
+기본값 (w0.5),sphere,37,10,32,30
+기본값 (w0.5),sphere,38,13,33,30
+기본값 (w0.5),sphere,39,12,42,30
+기본값 (w0.5),sphere,40,13,35,30
+기본값 (w0.5),sphere,41,13,48,30
+기본값 (w0.5),sphere,42,13,31,30
+기본값 (w0.5),sphere,43,7,37,30
+기본값 (w0.5),sphere,44,14,35,30
+기본값 (w0.5),sphere,45,9,43,30
+기본값 (w0.5),sphere,46,12,32,30
+기본값 (w0.5),sphere,47,11,36,30
+기본값 (w0.5),sphere,48,14,34,30
+기본값 (w0.5),sphere,49,13,31,30
+기본값 (w0.5),sphere,50,13,37,30
+기본값 (w0.5),sphere,51,11,34,30
+기본값 (w0.5),sphere,52,12,34,30
+기본값 (w0.5),sphere,53,10,40,30
+기본값 (w0.5),sphere,54,12,33,30
+기본값 (w0.5),sphere,55,11,39,30
+기본값 (w0.5),sphere,56,13,34,30
+기본값 (w0.5),sphere,57,15,35,30
+기본값 (w0.5),sphere,58,14,34,30
+기본값 (w0.5),sphere,59,15,35,30
+기본값 (w0.5),sphere,60,10,33,30
+기본값 (w0.5),sphere,61,14,33,30
+기본값 (w0.5),sphere,62,8,36,30
+기본값 (w0.5),sphere,63,8,40,30
+기본값 (w0.5),sphere,64,13,37,30
+기본값 (w0.5),sphere,65,15,36,30
+기본값 (w0.5),sphere,66,17,40,30
+기본값 (w0.5),sphere,67,11,37,30
+기본값 (w0.5),sphere,68,12,37,30
+기본값 (w0.5),sphere,69,8,30,30
+기본값 (w0.5),sphere,70,6,31,30
+기본값 (w0.5),sphere,71,11,33,30
+기본값 (w0.5),sphere,72,15,37,30
+기본값 (w0.5),sphere,73,16,32,30
+기본값 (w0.5),sphere,74,10,36,30
+기본값 (w0.5),sphere,75,15,33,30
+기본값 (w0.5),sphere,76,10,36,30
+기본값 (w0.5),sphere,77,11,32,30
+기본값 (w0.5),sphere,78,9,35,30
+기본값 (w0.5),sphere,79,12,35,30
+기본값 (w0.5),sphere,80,13,45,30
+기본값 (w0.5),sphere,81,14,35,30
+기본값 (w0.5),sphere,82,9,32,30
+기본값 (w0.5),sphere,83,12,37,30
+기본값 (w0.5),sphere,84,15,40,30
+기본값 (w0.5),sphere,85,13,41,30
+기본값 (w0.5),sphere,86,12,31,30
+기본값 (w0.5),sphere,87,9,32,30
+기본값 (w0.5),sphere,88,13,38,30
+기본값 (w0.5),sphere,89,12,31,30
+기본값 (w0.5),sphere,90,15,41,30
+기본값 (w0.5),sphere,91,14,40,30
+기본값 (w0.5),sphere,92,12,36,30
+기본값 (w0.5),sphere,93,15,34,30
+기본값 (w0.5),sphere,94,8,45,30
+기본값 (w0.5),sphere,95,12,32,30
+기본값 (w0.5),sphere,96,10,32,30
+기본값 (w0.5),sphere,97,14,42,30
+기본값 (w0.5),sphere,98,15,46,30
+기본값 (w0.5),sphere,99,13,39,30
+기본값 (w0.5),rastrigin,0,25,113,30
+기본값 (w0.5),rastrigin,1,22,65,30
+기본값 (w0.5),rastrigin,2,108,158,30
+기본값 (w0.5),rastrigin,3,50,274,30
+기본값 (w0.5),rastrigin,4,21,77,30
+기본값 (w0.5),rastrigin,5,29,128,30
+기본값 (w0.5),rastrigin,6,25,115,30
+기본값 (w0.5),rastrigin,7,33,136,30
+기본값 (w0.5),rastrigin,8,26,76,30
+기본값 (w0.5),rastrigin,9,39,102,30
+기본값 (w0.5),rastrigin,10,26,56,30
+기본값 (w0.5),rastrigin,11,38,109,30
+기본값 (w0.5),rastrigin,12,34,242,30
+기본값 (w0.5),rastrigin,13,38,102,30
+기본값 (w0.5),rastrigin,14,27,140,30
+기본값 (w0.5),rastrigin,15,25,79,30
+기본값 (w0.5),rastrigin,16,31,91,30
+기본값 (w0.5),rastrigin,17,23,78,30
+기본값 (w0.5),rastrigin,18,54,138,30
+기본값 (w0.5),rastrigin,19,33,101,30
+기본값 (w0.5),rastrigin,20,97,168,30
+기본값 (w0.5),rastrigin,21,27,92,30
+기본값 (w0.5),rastrigin,22,31,93,30
+기본값 (w0.5),rastrigin,23,,,0
+기본값 (w0.5),rastrigin,24,42,177,30
+기본값 (w0.5),rastrigin,25,45,157,30
+기본값 (w0.5),rastrigin,26,23,83,30
+기본값 (w0.5),rastrigin,27,28,136,30
+기본값 (w0.5),rastrigin,28,50,106,30
+기본값 (w0.5),rastrigin,29,22,75,30
+기본값 (w0.5),rastrigin,30,67,114,30
+기본값 (w0.5),rastrigin,31,33,101,30
+기본값 (w0.5),rastrigin,32,15,78,30
+기본값 (w0.5),rastrigin,33,20,134,30
+기본값 (w0.5),rastrigin,34,28,88,30
+기본값 (w0.5),rastrigin,35,33,147,30
+기본값 (w0.5),rastrigin,36,23,103,30
+기본값 (w0.5),rastrigin,37,21,71,30
+기본값 (w0.5),rastrigin,38,40,114,30
+기본값 (w0.5),rastrigin,39,30,98,30
+기본값 (w0.5),rastrigin,40,38,210,30
+기본값 (w0.5),rastrigin,41,26,66,30
+기본값 (w0.5),rastrigin,42,101,151,30
+기본값 (w0.5),rastrigin,43,25,84,30
+기본값 (w0.5),rastrigin,44,28,93,30
+기본값 (w0.5),rastrigin,45,37,193,30
+기본값 (w0.5),rastrigin,46,25,45,30
+기본값 (w0.5),rastrigin,47,30,116,30
+기본값 (w0.5),rastrigin,48,67,134,30
+기본값 (w0.5),rastrigin,49,24,166,30
+기본값 (w0.5),rastrigin,50,27,95,30
+기본값 (w0.5),rastrigin,51,34,82,30
+기본값 (w0.5),rastrigin,52,47,144,30
+기본값 (w0.5),rastrigin,53,32,95,30
+기본값 (w0.5),rastrigin,54,25,90,30
+기본값 (w0.5),rastrigin,55,24,83,30
+기본값 (w0.5),rastrigin,56,27,205,30
+기본값 (w0.5),rastrigin,57,,,0
+기본값 (w0.5),rastrigin,58,,,0
+기본값 (w0.5),rastrigin,59,26,124,30
+기본값 (w0.5),rastrigin,60,29,161,30
+기본값 (w0.5),rastrigin,61,,,0
+기본값 (w0.5),rastrigin,62,,,0
+기본값 (w0.5),rastrigin,63,22,131,30
+기본값 (w0.5),rastrigin,64,30,149,30
+기본값 (w0.5),rastrigin,65,25,70,30
+기본값 (w0.5),rastrigin,66,,,0
+기본값 (w0.5),rastrigin,67,28,86,30
+기본값 (w0.5),rastrigin,68,29,85,30
+기본값 (w0.5),rastrigin,69,46,91,30
+기본값 (w0.5),rastrigin,70,,,0
+기본값 (w0.5),rastrigin,71,29,106,30
+기본값 (w0.5),rastrigin,72,44,111,30
+기본값 (w0.5),rastrigin,73,30,94,30
+기본값 (w0.5),rastrigin,74,64,111,30
+기본값 (w0.5),rastrigin,75,35,167,30
+기본값 (w0.5),rastrigin,76,58,164,30
+기본값 (w0.5),rastrigin,77,32,78,30
+기본값 (w0.5),rastrigin,78,42,161,30
+기본값 (w0.5),rastrigin,79,24,131,30
+기본값 (w0.5),rastrigin,80,70,197,30
+기본값 (w0.5),rastrigin,81,29,126,30
+기본값 (w0.5),rastrigin,82,36,75,30
+기본값 (w0.5),rastrigin,83,29,97,30
+기본값 (w0.5),rastrigin,84,36,130,30
+기본값 (w0.5),rastrigin,85,18,265,30
+기본값 (w0.5),rastrigin,86,21,100,30
+기본값 (w0.5),rastrigin,87,33,74,30
+기본값 (w0.5),rastrigin,88,61,158,30
+기본값 (w0.5),rastrigin,89,30,92,30
+기본값 (w0.5),rastrigin,90,28,185,30
+기본값 (w0.5),rastrigin,91,51,94,30
+기본값 (w0.5),rastrigin,92,21,75,30
+기본값 (w0.5),rastrigin,93,34,138,30
+기본값 (w0.5),rastrigin,94,24,83,30
+기본값 (w0.5),rastrigin,95,32,103,30
+기본값 (w0.5),rastrigin,96,26,69,30
+기본값 (w0.5),rastrigin,97,28,100,30
+기본값 (w0.5),rastrigin,98,66,144,30
+기본값 (w0.5),rastrigin,99,27,151,30
+기본값 (w0.5),ackley,0,37,59,30
+기본값 (w0.5),ackley,1,33,58,30
+기본값 (w0.5),ackley,2,36,75,30
+기본값 (w0.5),ackley,3,27,61,30
+기본값 (w0.5),ackley,4,34,64,30
+기본값 (w0.5),ackley,5,34,61,30
+기본값 (w0.5),ackley,6,32,59,30
+기본값 (w0.5),ackley,7,31,67,30
+기본값 (w0.5),ackley,8,29,54,30
+기본값 (w0.5),ackley,9,33,63,30
+기본값 (w0.5),ackley,10,32,59,30
+기본값 (w0.5),ackley,11,31,62,30
+기본값 (w0.5),ackley,12,29,63,30
+기본값 (w0.5),ackley,13,30,54,30
+기본값 (w0.5),ackley,14,30,56,30
+기본값 (w0.5),ackley,15,31,64,30
+기본값 (w0.5),ackley,16,36,65,30
+기본값 (w0.5),ackley,17,33,58,30
+기본값 (w0.5),ackley,18,33,72,30
+기본값 (w0.5),ackley,19,35,59,30
+기본값 (w0.5),ackley,20,29,62,30
+기본값 (w0.5),ackley,21,32,65,30
+기본값 (w0.5),ackley,22,35,60,30
+기본값 (w0.5),ackley,23,33,63,30
+기본값 (w0.5),ackley,24,28,69,30
+기본값 (w0.5),ackley,25,36,63,30
+기본값 (w0.5),ackley,26,32,60,30
+기본값 (w0.5),ackley,27,29,63,30
+기본값 (w0.5),ackley,28,36,58,30
+기본값 (w0.5),ackley,29,34,63,30
+기본값 (w0.5),ackley,30,34,54,30
+기본값 (w0.5),ackley,31,37,65,30
+기본값 (w0.5),ackley,32,31,57,30
+기본값 (w0.5),ackley,33,30,60,30
+기본값 (w0.5),ackley,34,27,66,30
+기본값 (w0.5),ackley,35,33,65,30
+기본값 (w0.5),ackley,36,37,57,30
+기본값 (w0.5),ackley,37,33,58,30
+기본값 (w0.5),ackley,38,29,67,30
+기본값 (w0.5),ackley,39,30,63,30
+기본값 (w0.5),ackley,40,33,64,30
+기본값 (w0.5),ackley,41,25,59,30
+기본값 (w0.5),ackley,42,31,61,30
+기본값 (w0.5),ackley,43,28,65,30
+기본값 (w0.5),ackley,44,30,61,30
+기본값 (w0.5),ackley,45,32,72,30
+기본값 (w0.5),ackley,46,30,62,30
+기본값 (w0.5),ackley,47,38,64,30
+기본값 (w0.5),ackley,48,33,55,30
+기본값 (w0.5),ackley,49,33,59,30
+기본값 (w0.5),ackley,50,34,63,30
+기본값 (w0.5),ackley,51,36,64,30
+기본값 (w0.5),ackley,52,26,59,30
+기본값 (w0.5),ackley,53,34,59,30
+기본값 (w0.5),ackley,54,34,61,30
+기본값 (w0.5),ackley,55,36,67,30
+기본값 (w0.5),ackley,56,31,55,30
+기본값 (w0.5),ackley,57,31,58,30
+기본값 (w0.5),ackley,58,33,63,30
+기본값 (w0.5),ackley,59,35,60,30
+기본값 (w0.5),ackley,60,33,61,30
+기본값 (w0.5),ackley,61,35,62,30
+기본값 (w0.5),ackley,62,37,63,30
+기본값 (w0.5),ackley,63,27,66,30
+기본값 (w0.5),ackley,64,30,57,30
+기본값 (w0.5),ackley,65,31,60,30
+기본값 (w0.5),ackley,66,32,65,30
+기본값 (w0.5),ackley,67,32,63,30
+기본값 (w0.5),ackley,68,32,64,30
+기본값 (w0.5),ackley,69,34,54,30
+기본값 (w0.5),ackley,70,28,61,30
+기본값 (w0.5),ackley,71,36,57,30
+기본값 (w0.5),ackley,72,28,60,30
+기본값 (w0.5),ackley,73,32,63,30
+기본값 (w0.5),ackley,74,31,63,30
+기본값 (w0.5),ackley,75,35,57,30
+기본값 (w0.5),ackley,76,33,60,30
+기본값 (w0.5),ackley,77,37,60,30
+기본값 (w0.5),ackley,78,32,58,30
+기본값 (w0.5),ackley,79,30,62,30
+기본값 (w0.5),ackley,80,33,62,30
+기본값 (w0.5),ackley,81,28,57,30
+기본값 (w0.5),ackley,82,25,70,30
+기본값 (w0.5),ackley,83,31,54,30
+기본값 (w0.5),ackley,84,31,60,30
+기본값 (w0.5),ackley,85,35,62,30
+기본값 (w0.5),ackley,86,32,60,30
+기본값 (w0.5),ackley,87,30,70,30
+기본값 (w0.5),ackley,88,30,63,30
+기본값 (w0.5),ackley,89,33,58,30
+기본값 (w0.5),ackley,90,31,76,30
+기본값 (w0.5),ackley,91,38,58,30
+기본값 (w0.5),ackley,92,35,65,30
+기본값 (w0.5),ackley,93,35,60,30
+기본값 (w0.5),ackley,94,36,64,30
+기본값 (w0.5),ackley,95,34,61,30
+기본값 (w0.5),ackley,96,33,60,30
+기본값 (w0.5),ackley,97,31,67,30
+기본값 (w0.5),ackley,98,30,69,30
+기본값 (w0.5),ackley,99,31,61,30
+w0.9,sphere,0,79,,6
+w0.9,sphere,1,20,,6
+w0.9,sphere,2,124,,9
+w0.9,sphere,3,113,,11
+w0.9,sphere,4,29,,12
+w0.9,sphere,5,14,,6
+w0.9,sphere,6,64,,7
+w0.9,sphere,7,101,,6
+w0.9,sphere,8,20,,6
+w0.9,sphere,9,42,,7
+w0.9,sphere,10,29,,14
+w0.9,sphere,11,54,,8
+w0.9,sphere,12,102,,8
+w0.9,sphere,13,58,,5
+w0.9,sphere,14,173,,3
+w0.9,sphere,15,72,,5
+w0.9,sphere,16,51,,9
+w0.9,sphere,17,47,,7
+w0.9,sphere,18,103,,11
+w0.9,sphere,19,28,,12
+w0.9,sphere,20,34,,7
+w0.9,sphere,21,40,,8
+w0.9,sphere,22,66,,8
+w0.9,sphere,23,105,,8
+w0.9,sphere,24,40,,6
+w0.9,sphere,25,14,,11
+w0.9,sphere,26,103,,9
+w0.9,sphere,27,163,,6
+w0.9,sphere,28,29,,10
+w0.9,sphere,29,42,,8
+w0.9,sphere,30,62,,9
+w0.9,sphere,31,61,,9
+w0.9,sphere,32,155,,8
+w0.9,sphere,33,82,,7
+w0.9,sphere,34,75,,9
+w0.9,sphere,35,29,,8
+w0.9,sphere,36,68,,5
+w0.9,sphere,37,90,,10
+w0.9,sphere,38,47,,9
+w0.9,sphere,39,13,,4
+w0.9,sphere,40,123,,9
+w0.9,sphere,41,90,,7
+w0.9,sphere,42,66,,7
+w0.9,sphere,43,66,,4
+w0.9,sphere,44,82,,14
+w0.9,sphere,45,83,,10
+w0.9,sphere,46,62,,4
+w0.9,sphere,47,162,,5
+w0.9,sphere,48,63,,6
+w0.9,sphere,49,112,,7
+w0.9,sphere,50,147,,10
+w0.9,sphere,51,88,,10
+w0.9,sphere,52,72,,6
+w0.9,sphere,53,55,,8
+w0.9,sphere,54,39,,9
+w0.9,sphere,55,91,,8
+w0.9,sphere,56,49,,4
+w0.9,sphere,57,71,,9
+w0.9,sphere,58,54,,4
+w0.9,sphere,59,104,,5
+w0.9,sphere,60,21,,6
+w0.9,sphere,61,6,,8
+w0.9,sphere,62,90,,8
+w0.9,sphere,63,126,,10
+w0.9,sphere,64,112,,7
+w0.9,sphere,65,168,,10
+w0.9,sphere,66,120,,8
+w0.9,sphere,67,113,,6
+w0.9,sphere,68,54,,5
+w0.9,sphere,69,62,,9
+w0.9,sphere,70,19,,10
+w0.9,sphere,71,80,,4
+w0.9,sphere,72,28,,7
+w0.9,sphere,73,56,,6
+w0.9,sphere,74,27,,11
+w0.9,sphere,75,100,,9
+w0.9,sphere,76,100,,7
+w0.9,sphere,77,28,,5
+w0.9,sphere,78,22,,10
+w0.9,sphere,79,68,,9
+w0.9,sphere,80,136,,3
+w0.9,sphere,81,52,,11
+w0.9,sphere,82,51,,9
+w0.9,sphere,83,44,,7
+w0.9,sphere,84,66,,7
+w0.9,sphere,85,21,,9
+w0.9,sphere,86,72,,11
+w0.9,sphere,87,141,,7
+w0.9,sphere,88,84,,7
+w0.9,sphere,89,81,,6
+w0.9,sphere,90,48,,11
+w0.9,sphere,91,65,,9
+w0.9,sphere,92,25,,7
+w0.9,sphere,93,48,,7
+w0.9,sphere,94,26,,6
+w0.9,sphere,95,76,,15
+w0.9,sphere,96,104,,8
+w0.9,sphere,97,93,,11
+w0.9,sphere,98,16,,5
+w0.9,sphere,99,82,,10
+w0.9,rastrigin,0,271,,3
+w0.9,rastrigin,1,102,,1
+w0.9,rastrigin,2,345,,2
+w0.9,rastrigin,3,445,,4
+w0.9,rastrigin,4,237,,3
+w0.9,rastrigin,5,394,,3
+w0.9,rastrigin,6,1078,,3
+w0.9,rastrigin,7,346,,3
+w0.9,rastrigin,8,509,,5
+w0.9,rastrigin,9,235,,3
+w0.9,rastrigin,10,565,,6
+w0.9,rastrigin,11,376,,4
+w0.9,rastrigin,12,309,,4
+w0.9,rastrigin,13,676,,1
+w0.9,rastrigin,14,375,,1
+w0.9,rastrigin,15,230,,2
+w0.9,rastrigin,16,490,,3
+w0.9,rastrigin,17,403,,2
+w0.9,rastrigin,18,485,,3
+w0.9,rastrigin,19,342,,7
+w0.9,rastrigin,20,162,,3
+w0.9,rastrigin,21,385,,4
+w0.9,rastrigin,22,693,,4
+w0.9,rastrigin,23,443,,2
+w0.9,rastrigin,24,603,,2
+w0.9,rastrigin,25,322,,5
+w0.9,rastrigin,26,352,,6
+w0.9,rastrigin,27,471,,2
+w0.9,rastrigin,28,263,,2
+w0.9,rastrigin,29,365,,4
+w0.9,rastrigin,30,517,,6
+w0.9,rastrigin,31,380,,1
+w0.9,rastrigin,32,148,,2
+w0.9,rastrigin,33,399,,4
+w0.9,rastrigin,34,470,,4
+w0.9,rastrigin,35,232,,3
+w0.9,rastrigin,36,222,,1
+w0.9,rastrigin,37,266,,5
+w0.9,rastrigin,38,692,,2
+w0.9,rastrigin,39,463,,0
+w0.9,rastrigin,40,161,,7
+w0.9,rastrigin,41,174,,4
+w0.9,rastrigin,42,225,,5
+w0.9,rastrigin,43,383,,5
+w0.9,rastrigin,44,408,,2
+w0.9,rastrigin,45,542,,3
+w0.9,rastrigin,46,463,,2
+w0.9,rastrigin,47,336,,3
+w0.9,rastrigin,48,248,,3
+w0.9,rastrigin,49,387,,2
+w0.9,rastrigin,50,324,,3
+w0.9,rastrigin,51,213,,3
+w0.9,rastrigin,52,252,,4
+w0.9,rastrigin,53,420,,3
+w0.9,rastrigin,54,134,,4
+w0.9,rastrigin,55,239,,3
+w0.9,rastrigin,56,394,,2
+w0.9,rastrigin,57,208,,4
+w0.9,rastrigin,58,215,,4
+w0.9,rastrigin,59,583,,4
+w0.9,rastrigin,60,378,,5
+w0.9,rastrigin,61,244,,7
+w0.9,rastrigin,62,213,,4
+w0.9,rastrigin,63,180,,3
+w0.9,rastrigin,64,397,,2
+w0.9,rastrigin,65,424,,4
+w0.9,rastrigin,66,237,,5
+w0.9,rastrigin,67,303,,5
+w0.9,rastrigin,68,207,,3
+w0.9,rastrigin,69,364,,3
+w0.9,rastrigin,70,261,,3
+w0.9,rastrigin,71,759,,3
+w0.9,rastrigin,72,584,,2
+w0.9,rastrigin,73,374,,2
+w0.9,rastrigin,74,442,,4
+w0.9,rastrigin,75,403,,3
+w0.9,rastrigin,76,539,,4
+w0.9,rastrigin,77,191,,3
+w0.9,rastrigin,78,333,,4
+w0.9,rastrigin,79,553,,5
+w0.9,rastrigin,80,369,,2
+w0.9,rastrigin,81,243,,5
+w0.9,rastrigin,82,174,,9
+w0.9,rastrigin,83,320,,2
+w0.9,rastrigin,84,215,,2
+w0.9,rastrigin,85,60,,5
+w0.9,rastrigin,86,312,,3
+w0.9,rastrigin,87,385,,3
+w0.9,rastrigin,88,793,,1
+w0.9,rastrigin,89,298,,3
+w0.9,rastrigin,90,364,,3
+w0.9,rastrigin,91,461,,0
+w0.9,rastrigin,92,176,,3
+w0.9,rastrigin,93,188,,3
+w0.9,rastrigin,94,222,,4
+w0.9,rastrigin,95,518,,6
+w0.9,rastrigin,96,264,,3
+w0.9,rastrigin,97,456,,2
+w0.9,rastrigin,98,218,,2
+w0.9,rastrigin,99,412,,3
+w0.9,ackley,0,542,,2
+w0.9,ackley,1,235,,2
+w0.9,ackley,2,1058,,1
+w0.9,ackley,3,767,,1
+w0.9,ackley,4,342,,0
+w0.9,ackley,5,454,,2
+w0.9,ackley,6,511,,0
+w0.9,ackley,7,817,,1
+w0.9,ackley,8,598,,0
+w0.9,ackley,9,912,,3
+w0.9,ackley,10,332,,3
+w0.9,ackley,11,602,,0
+w0.9,ackley,12,373,,2
+w0.9,ackley,13,1007,,1
+w0.9,ackley,14,708,,0
+w0.9,ackley,15,615,,0
+w0.9,ackley,16,353,,0
+w0.9,ackley,17,621,,3
+w0.9,ackley,18,968,,3
+w0.9,ackley,19,238,,4
+w0.9,ackley,20,260,,2
+w0.9,ackley,21,924,,3
+w0.9,ackley,22,667,,0
+w0.9,ackley,23,1226,,2
+w0.9,ackley,24,1050,,1
+w0.9,ackley,25,563,,2
+w0.9,ackley,26,289,,3
+w0.9,ackley,27,1098,,0
+w0.9,ackley,28,373,,1
+w0.9,ackley,29,451,,0
+w0.9,ackley,30,609,,5
+w0.9,ackley,31,390,,1
+w0.9,ackley,32,901,,1
+w0.9,ackley,33,607,,4
+w0.9,ackley,34,727,,2
+w0.9,ackley,35,346,,1
+w0.9,ackley,36,1101,,1
+w0.9,ackley,37,724,,3
+w0.9,ackley,38,1088,,2
+w0.9,ackley,39,283,,1
+w0.9,ackley,40,772,,2
+w0.9,ackley,41,591,,0
+w0.9,ackley,42,532,,0
+w0.9,ackley,43,355,,1
+w0.9,ackley,44,557,,2
+w0.9,ackley,45,697,,1
+w0.9,ackley,46,753,,1
+w0.9,ackley,47,399,,2
+w0.9,ackley,48,586,,0
+w0.9,ackley,49,692,,1
+w0.9,ackley,50,758,,1
+w0.9,ackley,51,710,,1
+w0.9,ackley,52,505,,3
+w0.9,ackley,53,1023,,1
+w0.9,ackley,54,424,,1
+w0.9,ackley,55,858,,0
+w0.9,ackley,56,344,,0
+w0.9,ackley,57,622,,1
+w0.9,ackley,58,1307,,1
+w0.9,ackley,59,274,,2
+w0.9,ackley,60,874,,2
+w0.9,ackley,61,401,,1
+w0.9,ackley,62,308,,1
+w0.9,ackley,63,192,,3
+w0.9,ackley,64,1578,,2
+w0.9,ackley,65,495,,3
+w0.9,ackley,66,556,,2
+w0.9,ackley,67,622,,2
+w0.9,ackley,68,741,,0
+w0.9,ackley,69,803,,1
+w0.9,ackley,70,854,,2
+w0.9,ackley,71,961,,3
+w0.9,ackley,72,633,,1
+w0.9,ackley,73,646,,2
+w0.9,ackley,74,1629,,0
+w0.9,ackley,75,662,,3
+w0.9,ackley,76,428,,2
+w0.9,ackley,77,730,,1
+w0.9,ackley,78,280,,4
+w0.9,ackley,79,570,,2
+w0.9,ackley,80,695,,3
+w0.9,ackley,81,658,,2
+w0.9,ackley,82,343,,4
+w0.9,ackley,83,1192,,1
+w0.9,ackley,84,722,,0
+w0.9,ackley,85,141,,1
+w0.9,ackley,86,461,,1
+w0.9,ackley,87,352,,2
+w0.9,ackley,88,861,,1
+w0.9,ackley,89,632,,2
+w0.9,ackley,90,1478,,0
+w0.9,ackley,91,312,,0
+w0.9,ackley,92,551,,1
+w0.9,ackley,93,516,,0
+w0.9,ackley,94,452,,2
+w0.9,ackley,95,538,,2
+w0.9,ackley,96,616,,0
+w0.9,ackley,97,970,,2
+w0.9,ackley,98,853,,1
+w0.9,ackley,99,583,,1
+LDIW (Iter_max=200),sphere,0,37,119,30
+LDIW (Iter_max=200),sphere,1,29,118,30
+LDIW (Iter_max=200),sphere,2,59,120,30
+LDIW (Iter_max=200),sphere,3,33,129,30
+LDIW (Iter_max=200),sphere,4,31,107,30
+LDIW (Iter_max=200),sphere,5,51,124,30
+LDIW (Iter_max=200),sphere,6,58,124,30
+LDIW (Iter_max=200),sphere,7,47,126,30
+LDIW (Iter_max=200),sphere,8,30,117,30
+LDIW (Iter_max=200),sphere,9,40,126,30
+LDIW (Iter_max=200),sphere,10,54,122,30
+LDIW (Iter_max=200),sphere,11,42,114,30
+LDIW (Iter_max=200),sphere,12,58,130,30
+LDIW (Iter_max=200),sphere,13,41,118,30
+LDIW (Iter_max=200),sphere,14,46,116,30
+LDIW (Iter_max=200),sphere,15,37,116,30
+LDIW (Iter_max=200),sphere,16,40,122,30
+LDIW (Iter_max=200),sphere,17,58,120,30
+LDIW (Iter_max=200),sphere,18,32,117,30
+LDIW (Iter_max=200),sphere,19,37,128,30
+LDIW (Iter_max=200),sphere,20,31,120,30
+LDIW (Iter_max=200),sphere,21,32,122,30
+LDIW (Iter_max=200),sphere,22,53,119,30
+LDIW (Iter_max=200),sphere,23,32,135,30
+LDIW (Iter_max=200),sphere,24,34,105,30
+LDIW (Iter_max=200),sphere,25,53,128,30
+LDIW (Iter_max=200),sphere,26,33,132,30
+LDIW (Iter_max=200),sphere,27,61,118,30
+LDIW (Iter_max=200),sphere,28,48,123,30
+LDIW (Iter_max=200),sphere,29,46,122,30
+LDIW (Iter_max=200),sphere,30,42,112,30
+LDIW (Iter_max=200),sphere,31,46,121,30
+LDIW (Iter_max=200),sphere,32,35,123,30
+LDIW (Iter_max=200),sphere,33,58,115,30
+LDIW (Iter_max=200),sphere,34,50,110,30
+LDIW (Iter_max=200),sphere,35,53,116,30
+LDIW (Iter_max=200),sphere,36,35,119,30
+LDIW (Iter_max=200),sphere,37,37,115,30
+LDIW (Iter_max=200),sphere,38,38,116,30
+LDIW (Iter_max=200),sphere,39,12,116,30
+LDIW (Iter_max=200),sphere,40,47,114,30
+LDIW (Iter_max=200),sphere,41,41,115,30
+LDIW (Iter_max=200),sphere,42,33,118,30
+LDIW (Iter_max=200),sphere,43,29,128,30
+LDIW (Iter_max=200),sphere,44,52,120,30
+LDIW (Iter_max=200),sphere,45,54,125,30
+LDIW (Iter_max=200),sphere,46,46,115,30
+LDIW (Iter_max=200),sphere,47,51,118,30
+LDIW (Iter_max=200),sphere,48,49,121,30
+LDIW (Iter_max=200),sphere,49,44,108,30
+LDIW (Iter_max=200),sphere,50,44,113,30
+LDIW (Iter_max=200),sphere,51,50,115,30
+LDIW (Iter_max=200),sphere,52,33,119,30
+LDIW (Iter_max=200),sphere,53,32,123,30
+LDIW (Iter_max=200),sphere,54,51,113,30
+LDIW (Iter_max=200),sphere,55,61,122,30
+LDIW (Iter_max=200),sphere,56,42,112,30
+LDIW (Iter_max=200),sphere,57,37,122,30
+LDIW (Iter_max=200),sphere,58,58,120,30
+LDIW (Iter_max=200),sphere,59,35,118,30
+LDIW (Iter_max=200),sphere,60,47,116,30
+LDIW (Iter_max=200),sphere,61,6,116,30
+LDIW (Iter_max=200),sphere,62,55,116,30
+LDIW (Iter_max=200),sphere,63,29,127,30
+LDIW (Iter_max=200),sphere,64,44,116,30
+LDIW (Iter_max=200),sphere,65,59,126,30
+LDIW (Iter_max=200),sphere,66,37,120,30
+LDIW (Iter_max=200),sphere,67,42,117,30
+LDIW (Iter_max=200),sphere,68,45,126,30
+LDIW (Iter_max=200),sphere,69,44,119,30
+LDIW (Iter_max=200),sphere,70,42,121,30
+LDIW (Iter_max=200),sphere,71,49,108,30
+LDIW (Iter_max=200),sphere,72,44,116,30
+LDIW (Iter_max=200),sphere,73,36,121,30
+LDIW (Iter_max=200),sphere,74,18,116,30
+LDIW (Iter_max=200),sphere,75,36,123,30
+LDIW (Iter_max=200),sphere,76,30,126,30
+LDIW (Iter_max=200),sphere,77,37,107,30
+LDIW (Iter_max=200),sphere,78,39,116,30
+LDIW (Iter_max=200),sphere,79,45,123,30
+LDIW (Iter_max=200),sphere,80,40,110,30
+LDIW (Iter_max=200),sphere,81,60,134,30
+LDIW (Iter_max=200),sphere,82,47,120,30
+LDIW (Iter_max=200),sphere,83,40,118,30
+LDIW (Iter_max=200),sphere,84,48,113,30
+LDIW (Iter_max=200),sphere,85,17,117,30
+LDIW (Iter_max=200),sphere,86,60,116,30
+LDIW (Iter_max=200),sphere,87,14,118,30
+LDIW (Iter_max=200),sphere,88,48,121,30
+LDIW (Iter_max=200),sphere,89,46,113,30
+LDIW (Iter_max=200),sphere,90,52,121,30
+LDIW (Iter_max=200),sphere,91,43,108,30
+LDIW (Iter_max=200),sphere,92,27,117,30
+LDIW (Iter_max=200),sphere,93,45,132,30
+LDIW (Iter_max=200),sphere,94,40,118,30
+LDIW (Iter_max=200),sphere,95,40,124,30
+LDIW (Iter_max=200),sphere,96,50,125,30
+LDIW (Iter_max=200),sphere,97,39,122,30
+LDIW (Iter_max=200),sphere,98,44,125,30
+LDIW (Iter_max=200),sphere,99,56,118,30
+LDIW (Iter_max=200),rastrigin,0,80,,29
+LDIW (Iter_max=200),rastrigin,1,91,188,30
+LDIW (Iter_max=200),rastrigin,2,85,157,30
+LDIW (Iter_max=200),rastrigin,3,43,149,30
+LDIW (Iter_max=200),rastrigin,4,78,141,30
+LDIW (Iter_max=200),rastrigin,5,85,173,30
+LDIW (Iter_max=200),rastrigin,6,83,,29
+LDIW (Iter_max=200),rastrigin,7,98,179,30
+LDIW (Iter_max=200),rastrigin,8,78,,29
+LDIW (Iter_max=200),rastrigin,9,63,,29
+LDIW (Iter_max=200),rastrigin,10,76,192,30
+LDIW (Iter_max=200),rastrigin,11,65,,28
+LDIW (Iter_max=200),rastrigin,12,92,157,30
+LDIW (Iter_max=200),rastrigin,13,86,141,30
+LDIW (Iter_max=200),rastrigin,14,74,161,30
+LDIW (Iter_max=200),rastrigin,15,77,152,30
+LDIW (Iter_max=200),rastrigin,16,84,158,30
+LDIW (Iter_max=200),rastrigin,17,86,184,30
+LDIW (Iter_max=200),rastrigin,18,88,160,30
+LDIW (Iter_max=200),rastrigin,19,94,,29
+LDIW (Iter_max=200),rastrigin,20,87,163,30
+LDIW (Iter_max=200),rastrigin,21,68,196,30
+LDIW (Iter_max=200),rastrigin,22,79,179,30
+LDIW (Iter_max=200),rastrigin,23,75,160,30
+LDIW (Iter_max=200),rastrigin,24,91,166,30
+LDIW (Iter_max=200),rastrigin,25,85,152,30
+LDIW (Iter_max=200),rastrigin,26,95,164,30
+LDIW (Iter_max=200),rastrigin,27,96,199,30
+LDIW (Iter_max=200),rastrigin,28,84,,29
+LDIW (Iter_max=200),rastrigin,29,83,,29
+LDIW (Iter_max=200),rastrigin,30,72,168,30
+LDIW (Iter_max=200),rastrigin,31,71,,29
+LDIW (Iter_max=200),rastrigin,32,62,156,30
+LDIW (Iter_max=200),rastrigin,33,83,,29
+LDIW (Iter_max=200),rastrigin,34,92,150,30
+LDIW (Iter_max=200),rastrigin,35,78,174,30
+LDIW (Iter_max=200),rastrigin,36,69,156,30
+LDIW (Iter_max=200),rastrigin,37,81,,29
+LDIW (Iter_max=200),rastrigin,38,91,164,30
+LDIW (Iter_max=200),rastrigin,39,83,185,30
+LDIW (Iter_max=200),rastrigin,40,86,178,30
+LDIW (Iter_max=200),rastrigin,41,81,,29
+LDIW (Iter_max=200),rastrigin,42,54,173,30
+LDIW (Iter_max=200),rastrigin,43,83,,29
+LDIW (Iter_max=200),rastrigin,44,95,156,30
+LDIW (Iter_max=200),rastrigin,45,79,175,30
+LDIW (Iter_max=200),rastrigin,46,62,187,30
+LDIW (Iter_max=200),rastrigin,47,75,183,30
+LDIW (Iter_max=200),rastrigin,48,90,186,30
+LDIW (Iter_max=200),rastrigin,49,76,175,30
+LDIW (Iter_max=200),rastrigin,50,90,165,30
+LDIW (Iter_max=200),rastrigin,51,52,174,30
+LDIW (Iter_max=200),rastrigin,52,76,168,30
+LDIW (Iter_max=200),rastrigin,53,85,,28
+LDIW (Iter_max=200),rastrigin,54,80,160,30
+LDIW (Iter_max=200),rastrigin,55,72,167,30
+LDIW (Iter_max=200),rastrigin,56,106,,29
+LDIW (Iter_max=200),rastrigin,57,74,193,30
+LDIW (Iter_max=200),rastrigin,58,84,159,30
+LDIW (Iter_max=200),rastrigin,59,89,151,30
+LDIW (Iter_max=200),rastrigin,60,97,155,30
+LDIW (Iter_max=200),rastrigin,61,89,152,30
+LDIW (Iter_max=200),rastrigin,62,79,173,30
+LDIW (Iter_max=200),rastrigin,63,72,139,30
+LDIW (Iter_max=200),rastrigin,64,89,194,30
+LDIW (Iter_max=200),rastrigin,65,52,143,30
+LDIW (Iter_max=200),rastrigin,66,77,,29
+LDIW (Iter_max=200),rastrigin,67,97,160,30
+LDIW (Iter_max=200),rastrigin,68,74,156,30
+LDIW (Iter_max=200),rastrigin,69,94,184,30
+LDIW (Iter_max=200),rastrigin,70,88,171,30
+LDIW (Iter_max=200),rastrigin,71,74,182,30
+LDIW (Iter_max=200),rastrigin,72,88,158,30
+LDIW (Iter_max=200),rastrigin,73,88,173,30
+LDIW (Iter_max=200),rastrigin,74,62,,28
+LDIW (Iter_max=200),rastrigin,75,88,,28
+LDIW (Iter_max=200),rastrigin,76,87,,29
+LDIW (Iter_max=200),rastrigin,77,93,146,30
+LDIW (Iter_max=200),rastrigin,78,68,158,30
+LDIW (Iter_max=200),rastrigin,79,83,180,30
+LDIW (Iter_max=200),rastrigin,80,89,,28
+LDIW (Iter_max=200),rastrigin,81,86,184,30
+LDIW (Iter_max=200),rastrigin,82,80,161,30
+LDIW (Iter_max=200),rastrigin,83,76,170,30
+LDIW (Iter_max=200),rastrigin,84,87,193,30
+LDIW (Iter_max=200),rastrigin,85,91,147,30
+LDIW (Iter_max=200),rastrigin,86,72,,29
+LDIW (Iter_max=200),rastrigin,87,95,185,30
+LDIW (Iter_max=200),rastrigin,88,76,186,30
+LDIW (Iter_max=200),rastrigin,89,98,175,30
+LDIW (Iter_max=200),rastrigin,90,88,182,30
+LDIW (Iter_max=200),rastrigin,91,79,159,30
+LDIW (Iter_max=200),rastrigin,92,79,155,30
+LDIW (Iter_max=200),rastrigin,93,95,147,30
+LDIW (Iter_max=200),rastrigin,94,84,164,30
+LDIW (Iter_max=200),rastrigin,95,84,171,30
+LDIW (Iter_max=200),rastrigin,96,82,151,30
+LDIW (Iter_max=200),rastrigin,97,91,,29
+LDIW (Iter_max=200),rastrigin,98,94,168,30
+LDIW (Iter_max=200),rastrigin,99,88,183,30
+LDIW (Iter_max=200),ackley,0,94,148,30
+LDIW (Iter_max=200),ackley,1,91,146,30
+LDIW (Iter_max=200),ackley,2,91,152,30
+LDIW (Iter_max=200),ackley,3,89,159,30
+LDIW (Iter_max=200),ackley,4,87,146,30
+LDIW (Iter_max=200),ackley,5,101,154,30
+LDIW (Iter_max=200),ackley,6,101,151,30
+LDIW (Iter_max=200),ackley,7,101,153,30
+LDIW (Iter_max=200),ackley,8,101,143,30
+LDIW (Iter_max=200),ackley,9,93,151,30
+LDIW (Iter_max=200),ackley,10,101,150,30
+LDIW (Iter_max=200),ackley,11,100,150,30
+LDIW (Iter_max=200),ackley,12,96,159,30
+LDIW (Iter_max=200),ackley,13,98,157,30
+LDIW (Iter_max=200),ackley,14,76,150,30
+LDIW (Iter_max=200),ackley,15,102,151,30
+LDIW (Iter_max=200),ackley,16,98,149,30
+LDIW (Iter_max=200),ackley,17,83,156,30
+LDIW (Iter_max=200),ackley,18,104,149,30
+LDIW (Iter_max=200),ackley,19,94,153,30
+LDIW (Iter_max=200),ackley,20,91,159,30
+LDIW (Iter_max=200),ackley,21,98,158,30
+LDIW (Iter_max=200),ackley,22,99,147,30
+LDIW (Iter_max=200),ackley,23,96,156,30
+LDIW (Iter_max=200),ackley,24,96,140,30
+LDIW (Iter_max=200),ackley,25,79,140,30
+LDIW (Iter_max=200),ackley,26,90,148,30
+LDIW (Iter_max=200),ackley,27,102,158,30
+LDIW (Iter_max=200),ackley,28,90,151,30
+LDIW (Iter_max=200),ackley,29,81,155,30
+LDIW (Iter_max=200),ackley,30,80,150,30
+LDIW (Iter_max=200),ackley,31,94,148,30
+LDIW (Iter_max=200),ackley,32,107,149,30
+LDIW (Iter_max=200),ackley,33,102,142,30
+LDIW (Iter_max=200),ackley,34,104,147,30
+LDIW (Iter_max=200),ackley,35,97,155,30
+LDIW (Iter_max=200),ackley,36,83,143,30
+LDIW (Iter_max=200),ackley,37,103,160,30
+LDIW (Iter_max=200),ackley,38,98,143,30
+LDIW (Iter_max=200),ackley,39,92,146,30
+LDIW (Iter_max=200),ackley,40,103,153,30
+LDIW (Iter_max=200),ackley,41,92,144,30
+LDIW (Iter_max=200),ackley,42,90,138,30
+LDIW (Iter_max=200),ackley,43,98,151,30
+LDIW (Iter_max=200),ackley,44,99,153,30
+LDIW (Iter_max=200),ackley,45,89,160,30
+LDIW (Iter_max=200),ackley,46,100,150,30
+LDIW (Iter_max=200),ackley,47,105,150,30
+LDIW (Iter_max=200),ackley,48,94,152,30
+LDIW (Iter_max=200),ackley,49,93,145,30
+LDIW (Iter_max=200),ackley,50,104,147,30
+LDIW (Iter_max=200),ackley,51,93,152,30
+LDIW (Iter_max=200),ackley,52,97,148,30
+LDIW (Iter_max=200),ackley,53,85,151,30
+LDIW (Iter_max=200),ackley,54,104,154,30
+LDIW (Iter_max=200),ackley,55,99,151,30
+LDIW (Iter_max=200),ackley,56,96,143,30
+LDIW (Iter_max=200),ackley,57,96,145,30
+LDIW (Iter_max=200),ackley,58,96,147,30
+LDIW (Iter_max=200),ackley,59,91,150,30
+LDIW (Iter_max=200),ackley,60,89,145,30
+LDIW (Iter_max=200),ackley,61,96,150,30
+LDIW (Iter_max=200),ackley,62,96,157,30
+LDIW (Iter_max=200),ackley,63,90,149,30
+LDIW (Iter_max=200),ackley,64,98,138,30
+LDIW (Iter_max=200),ackley,65,94,159,30
+LDIW (Iter_max=200),ackley,66,95,149,30
+LDIW (Iter_max=200),ackley,67,100,158,30
+LDIW (Iter_max=200),ackley,68,99,145,30
+LDIW (Iter_max=200),ackley,69,96,150,30
+LDIW (Iter_max=200),ackley,70,100,159,30
+LDIW (Iter_max=200),ackley,71,92,155,30
+LDIW (Iter_max=200),ackley,72,97,155,30
+LDIW (Iter_max=200),ackley,73,87,143,30
+LDIW (Iter_max=200),ackley,74,96,168,30
+LDIW (Iter_max=200),ackley,75,100,155,30
+LDIW (Iter_max=200),ackley,76,75,156,30
+LDIW (Iter_max=200),ackley,77,94,141,30
+LDIW (Iter_max=200),ackley,78,98,141,30
+LDIW (Iter_max=200),ackley,79,93,147,30
+LDIW (Iter_max=200),ackley,80,92,145,30
+LDIW (Iter_max=200),ackley,81,92,147,30
+LDIW (Iter_max=200),ackley,82,84,148,30
+LDIW (Iter_max=200),ackley,83,102,146,30
+LDIW (Iter_max=200),ackley,84,78,149,30
+LDIW (Iter_max=200),ackley,85,92,149,30
+LDIW (Iter_max=200),ackley,86,87,167,30
+LDIW (Iter_max=200),ackley,87,93,153,30
+LDIW (Iter_max=200),ackley,88,106,149,30
+LDIW (Iter_max=200),ackley,89,96,139,30
+LDIW (Iter_max=200),ackley,90,107,147,30
+LDIW (Iter_max=200),ackley,91,90,161,30
+LDIW (Iter_max=200),ackley,92,84,149,30
+LDIW (Iter_max=200),ackley,93,87,145,30
+LDIW (Iter_max=200),ackley,94,84,143,30
+LDIW (Iter_max=200),ackley,95,94,153,30
+LDIW (Iter_max=200),ackley,96,102,151,30
+LDIW (Iter_max=200),ackley,97,94,153,30
+LDIW (Iter_max=200),ackley,98,86,155,30
+LDIW (Iter_max=200),ackley,99,98,150,30
+LDIW (Iter_max=2000),sphere,0,45,411,30
+LDIW (Iter_max=2000),sphere,1,20,428,30
+LDIW (Iter_max=2000),sphere,2,82,427,30
+LDIW (Iter_max=2000),sphere,3,41,462,30
+LDIW (Iter_max=2000),sphere,4,28,454,30
+LDIW (Iter_max=2000),sphere,5,40,472,30
+LDIW (Iter_max=2000),sphere,6,103,439,30
+LDIW (Iter_max=2000),sphere,7,98,437,30
+LDIW (Iter_max=2000),sphere,8,66,396,30
+LDIW (Iter_max=2000),sphere,9,64,437,30
+LDIW (Iter_max=2000),sphere,10,29,402,30
+LDIW (Iter_max=2000),sphere,11,45,382,30
+LDIW (Iter_max=2000),sphere,12,49,348,30
+LDIW (Iter_max=2000),sphere,13,44,364,30
+LDIW (Iter_max=2000),sphere,14,63,491,30
+LDIW (Iter_max=2000),sphere,15,81,419,30
+LDIW (Iter_max=2000),sphere,16,46,425,30
+LDIW (Iter_max=2000),sphere,17,43,387,30
+LDIW (Iter_max=2000),sphere,18,56,432,30
+LDIW (Iter_max=2000),sphere,19,20,467,30
+LDIW (Iter_max=2000),sphere,20,109,401,30
+LDIW (Iter_max=2000),sphere,21,77,428,30
+LDIW (Iter_max=2000),sphere,22,29,426,30
+LDIW (Iter_max=2000),sphere,23,81,449,30
+LDIW (Iter_max=2000),sphere,24,53,390,30
+LDIW (Iter_max=2000),sphere,25,73,393,30
+LDIW (Iter_max=2000),sphere,26,112,390,30
+LDIW (Iter_max=2000),sphere,27,94,424,30
+LDIW (Iter_max=2000),sphere,28,72,481,30
+LDIW (Iter_max=2000),sphere,29,35,411,30
+LDIW (Iter_max=2000),sphere,30,58,466,30
+LDIW (Iter_max=2000),sphere,31,59,401,30
+LDIW (Iter_max=2000),sphere,32,79,469,30
+LDIW (Iter_max=2000),sphere,33,57,420,30
+LDIW (Iter_max=2000),sphere,34,55,451,30
+LDIW (Iter_max=2000),sphere,35,72,375,30
+LDIW (Iter_max=2000),sphere,36,90,437,30
+LDIW (Iter_max=2000),sphere,37,73,443,30
+LDIW (Iter_max=2000),sphere,38,32,411,30
+LDIW (Iter_max=2000),sphere,39,13,462,30
+LDIW (Iter_max=2000),sphere,40,67,494,30
+LDIW (Iter_max=2000),sphere,41,64,476,30
+LDIW (Iter_max=2000),sphere,42,62,444,30
+LDIW (Iter_max=2000),sphere,43,103,436,30
+LDIW (Iter_max=2000),sphere,44,64,439,30
+LDIW (Iter_max=2000),sphere,45,71,442,30
+LDIW (Iter_max=2000),sphere,46,78,463,30
+LDIW (Iter_max=2000),sphere,47,108,426,30
+LDIW (Iter_max=2000),sphere,48,47,438,30
+LDIW (Iter_max=2000),sphere,49,35,486,30
+LDIW (Iter_max=2000),sphere,50,30,432,30
+LDIW (Iter_max=2000),sphere,51,89,396,30
+LDIW (Iter_max=2000),sphere,52,69,407,30
+LDIW (Iter_max=2000),sphere,53,59,487,30
+LDIW (Iter_max=2000),sphere,54,93,388,30
+LDIW (Iter_max=2000),sphere,55,86,472,30
+LDIW (Iter_max=2000),sphere,56,30,435,30
+LDIW (Iter_max=2000),sphere,57,31,434,30
+LDIW (Iter_max=2000),sphere,58,66,441,30
+LDIW (Iter_max=2000),sphere,59,95,463,30
+LDIW (Iter_max=2000),sphere,60,67,434,30
+LDIW (Iter_max=2000),sphere,61,6,414,30
+LDIW (Iter_max=2000),sphere,62,81,466,30
+LDIW (Iter_max=2000),sphere,63,52,392,30
+LDIW (Iter_max=2000),sphere,64,83,408,30
+LDIW (Iter_max=2000),sphere,65,126,383,30
+LDIW (Iter_max=2000),sphere,66,88,389,30
+LDIW (Iter_max=2000),sphere,67,40,434,30
+LDIW (Iter_max=2000),sphere,68,58,394,30
+LDIW (Iter_max=2000),sphere,69,100,459,30
+LDIW (Iter_max=2000),sphere,70,25,428,30
+LDIW (Iter_max=2000),sphere,71,86,436,30
+LDIW (Iter_max=2000),sphere,72,28,394,30
+LDIW (Iter_max=2000),sphere,73,82,396,30
+LDIW (Iter_max=2000),sphere,74,29,386,30
+LDIW (Iter_max=2000),sphere,75,77,418,30
+LDIW (Iter_max=2000),sphere,76,47,443,30
+LDIW (Iter_max=2000),sphere,77,42,401,30
+LDIW (Iter_max=2000),sphere,78,67,452,30
+LDIW (Iter_max=2000),sphere,79,51,406,30
+LDIW (Iter_max=2000),sphere,80,76,449,30
+LDIW (Iter_max=2000),sphere,81,56,401,30
+LDIW (Iter_max=2000),sphere,82,98,400,30
+LDIW (Iter_max=2000),sphere,83,105,466,30
+LDIW (Iter_max=2000),sphere,84,75,386,30
+LDIW (Iter_max=2000),sphere,85,23,477,30
+LDIW (Iter_max=2000),sphere,86,120,498,30
+LDIW (Iter_max=2000),sphere,87,24,486,30
+LDIW (Iter_max=2000),sphere,88,77,425,30
+LDIW (Iter_max=2000),sphere,89,61,471,30
+LDIW (Iter_max=2000),sphere,90,43,444,30
+LDIW (Iter_max=2000),sphere,91,77,437,30
+LDIW (Iter_max=2000),sphere,92,34,469,30
+LDIW (Iter_max=2000),sphere,93,92,430,30
+LDIW (Iter_max=2000),sphere,94,26,443,30
+LDIW (Iter_max=2000),sphere,95,107,399,30
+LDIW (Iter_max=2000),sphere,96,74,408,30
+LDIW (Iter_max=2000),sphere,97,74,501,30
+LDIW (Iter_max=2000),sphere,98,68,426,30
+LDIW (Iter_max=2000),sphere,99,39,393,30
+LDIW (Iter_max=2000),rastrigin,0,173,486,30
+LDIW (Iter_max=2000),rastrigin,1,172,628,30
+LDIW (Iter_max=2000),rastrigin,2,240,536,30
+LDIW (Iter_max=2000),rastrigin,3,216,560,30
+LDIW (Iter_max=2000),rastrigin,4,80,512,30
+LDIW (Iter_max=2000),rastrigin,5,190,498,30
+LDIW (Iter_max=2000),rastrigin,6,241,488,30
+LDIW (Iter_max=2000),rastrigin,7,152,557,30
+LDIW (Iter_max=2000),rastrigin,8,171,561,30
+LDIW (Iter_max=2000),rastrigin,9,145,478,30
+LDIW (Iter_max=2000),rastrigin,10,181,526,30
+LDIW (Iter_max=2000),rastrigin,11,246,558,30
+LDIW (Iter_max=2000),rastrigin,12,190,530,30
+LDIW (Iter_max=2000),rastrigin,13,89,503,30
+LDIW (Iter_max=2000),rastrigin,14,250,691,30
+LDIW (Iter_max=2000),rastrigin,15,185,554,30
+LDIW (Iter_max=2000),rastrigin,16,152,539,30
+LDIW (Iter_max=2000),rastrigin,17,208,565,30
+LDIW (Iter_max=2000),rastrigin,18,194,582,30
+LDIW (Iter_max=2000),rastrigin,19,232,619,30
+LDIW (Iter_max=2000),rastrigin,20,225,512,30
+LDIW (Iter_max=2000),rastrigin,21,171,487,30
+LDIW (Iter_max=2000),rastrigin,22,252,607,30
+LDIW (Iter_max=2000),rastrigin,23,122,490,30
+LDIW (Iter_max=2000),rastrigin,24,235,556,30
+LDIW (Iter_max=2000),rastrigin,25,178,462,30
+LDIW (Iter_max=2000),rastrigin,26,185,509,30
+LDIW (Iter_max=2000),rastrigin,27,211,500,30
+LDIW (Iter_max=2000),rastrigin,28,154,535,30
+LDIW (Iter_max=2000),rastrigin,29,224,513,30
+LDIW (Iter_max=2000),rastrigin,30,172,513,30
+LDIW (Iter_max=2000),rastrigin,31,201,637,30
+LDIW (Iter_max=2000),rastrigin,32,124,484,30
+LDIW (Iter_max=2000),rastrigin,33,156,492,30
+LDIW (Iter_max=2000),rastrigin,34,63,516,30
+LDIW (Iter_max=2000),rastrigin,35,256,596,30
+LDIW (Iter_max=2000),rastrigin,36,189,508,30
+LDIW (Iter_max=2000),rastrigin,37,150,531,30
+LDIW (Iter_max=2000),rastrigin,38,172,522,30
+LDIW (Iter_max=2000),rastrigin,39,225,469,30
+LDIW (Iter_max=2000),rastrigin,40,217,627,30
+LDIW (Iter_max=2000),rastrigin,41,194,533,30
+LDIW (Iter_max=2000),rastrigin,42,140,491,30
+LDIW (Iter_max=2000),rastrigin,43,156,505,30
+LDIW (Iter_max=2000),rastrigin,44,231,512,30
+LDIW (Iter_max=2000),rastrigin,45,213,533,30
+LDIW (Iter_max=2000),rastrigin,46,163,596,30
+LDIW (Iter_max=2000),rastrigin,47,236,529,30
+LDIW (Iter_max=2000),rastrigin,48,178,484,30
+LDIW (Iter_max=2000),rastrigin,49,214,545,30
+LDIW (Iter_max=2000),rastrigin,50,213,512,30
+LDIW (Iter_max=2000),rastrigin,51,208,505,30
+LDIW (Iter_max=2000),rastrigin,52,160,445,30
+LDIW (Iter_max=2000),rastrigin,53,182,682,30
+LDIW (Iter_max=2000),rastrigin,54,211,495,30
+LDIW (Iter_max=2000),rastrigin,55,129,519,30
+LDIW (Iter_max=2000),rastrigin,56,187,517,30
+LDIW (Iter_max=2000),rastrigin,57,152,505,30
+LDIW (Iter_max=2000),rastrigin,58,251,507,30
+LDIW (Iter_max=2000),rastrigin,59,224,544,30
+LDIW (Iter_max=2000),rastrigin,60,240,678,30
+LDIW (Iter_max=2000),rastrigin,61,201,544,30
+LDIW (Iter_max=2000),rastrigin,62,188,539,30
+LDIW (Iter_max=2000),rastrigin,63,173,522,30
+LDIW (Iter_max=2000),rastrigin,64,205,500,30
+LDIW (Iter_max=2000),rastrigin,65,214,490,30
+LDIW (Iter_max=2000),rastrigin,66,125,543,30
+LDIW (Iter_max=2000),rastrigin,67,251,532,30
+LDIW (Iter_max=2000),rastrigin,68,156,550,30
+LDIW (Iter_max=2000),rastrigin,69,182,543,30
+LDIW (Iter_max=2000),rastrigin,70,215,566,30
+LDIW (Iter_max=2000),rastrigin,71,215,538,30
+LDIW (Iter_max=2000),rastrigin,72,132,552,30
+LDIW (Iter_max=2000),rastrigin,73,208,565,30
+LDIW (Iter_max=2000),rastrigin,74,152,460,30
+LDIW (Iter_max=2000),rastrigin,75,234,508,30
+LDIW (Iter_max=2000),rastrigin,76,190,536,30
+LDIW (Iter_max=2000),rastrigin,77,146,513,30
+LDIW (Iter_max=2000),rastrigin,78,136,582,30
+LDIW (Iter_max=2000),rastrigin,79,255,641,30
+LDIW (Iter_max=2000),rastrigin,80,257,608,30
+LDIW (Iter_max=2000),rastrigin,81,162,514,30
+LDIW (Iter_max=2000),rastrigin,82,161,435,30
+LDIW (Iter_max=2000),rastrigin,83,228,520,30
+LDIW (Iter_max=2000),rastrigin,84,216,498,30
+LDIW (Iter_max=2000),rastrigin,85,43,502,30
+LDIW (Iter_max=2000),rastrigin,86,108,572,30
+LDIW (Iter_max=2000),rastrigin,87,165,604,30
+LDIW (Iter_max=2000),rastrigin,88,238,518,30
+LDIW (Iter_max=2000),rastrigin,89,176,554,30
+LDIW (Iter_max=2000),rastrigin,90,177,591,30
+LDIW (Iter_max=2000),rastrigin,91,271,543,30
+LDIW (Iter_max=2000),rastrigin,92,201,557,30
+LDIW (Iter_max=2000),rastrigin,93,162,501,30
+LDIW (Iter_max=2000),rastrigin,94,177,539,30
+LDIW (Iter_max=2000),rastrigin,95,132,476,30
+LDIW (Iter_max=2000),rastrigin,96,153,523,30
+LDIW (Iter_max=2000),rastrigin,97,142,529,30
+LDIW (Iter_max=2000),rastrigin,98,212,566,30
+LDIW (Iter_max=2000),rastrigin,99,116,492,30
+LDIW (Iter_max=2000),ackley,0,278,508,30
+LDIW (Iter_max=2000),ackley,1,235,577,30
+LDIW (Iter_max=2000),ackley,2,263,566,30
+LDIW (Iter_max=2000),ackley,3,188,541,30
+LDIW (Iter_max=2000),ackley,4,226,570,30
+LDIW (Iter_max=2000),ackley,5,244,569,30
+LDIW (Iter_max=2000),ackley,6,254,513,30
+LDIW (Iter_max=2000),ackley,7,322,561,30
+LDIW (Iter_max=2000),ackley,8,207,553,30
+LDIW (Iter_max=2000),ackley,9,123,577,30
+LDIW (Iter_max=2000),ackley,10,239,570,30
+LDIW (Iter_max=2000),ackley,11,262,514,30
+LDIW (Iter_max=2000),ackley,12,173,529,30
+LDIW (Iter_max=2000),ackley,13,250,486,30
+LDIW (Iter_max=2000),ackley,14,275,548,30
+LDIW (Iter_max=2000),ackley,15,266,505,30
+LDIW (Iter_max=2000),ackley,16,218,520,30
+LDIW (Iter_max=2000),ackley,17,187,560,30
+LDIW (Iter_max=2000),ackley,18,288,543,30
+LDIW (Iter_max=2000),ackley,19,237,589,30
+LDIW (Iter_max=2000),ackley,20,201,585,30
+LDIW (Iter_max=2000),ackley,21,279,514,30
+LDIW (Iter_max=2000),ackley,22,166,540,30
+LDIW (Iter_max=2000),ackley,23,194,551,30
+LDIW (Iter_max=2000),ackley,24,241,581,30
+LDIW (Iter_max=2000),ackley,25,255,475,30
+LDIW (Iter_max=2000),ackley,26,198,519,30
+LDIW (Iter_max=2000),ackley,27,200,544,30
+LDIW (Iter_max=2000),ackley,28,279,552,30
+LDIW (Iter_max=2000),ackley,29,210,510,30
+LDIW (Iter_max=2000),ackley,30,224,600,30
+LDIW (Iter_max=2000),ackley,31,194,521,30
+LDIW (Iter_max=2000),ackley,32,244,597,30
+LDIW (Iter_max=2000),ackley,33,197,495,30
+LDIW (Iter_max=2000),ackley,34,211,532,30
+LDIW (Iter_max=2000),ackley,35,187,512,30
+LDIW (Iter_max=2000),ackley,36,203,574,30
+LDIW (Iter_max=2000),ackley,37,172,563,30
+LDIW (Iter_max=2000),ackley,38,225,525,30
+LDIW (Iter_max=2000),ackley,39,259,546,30
+LDIW (Iter_max=2000),ackley,40,247,570,30
+LDIW (Iter_max=2000),ackley,41,168,600,30
+LDIW (Iter_max=2000),ackley,42,291,552,30
+LDIW (Iter_max=2000),ackley,43,265,536,30
+LDIW (Iter_max=2000),ackley,44,180,536,30
+LDIW (Iter_max=2000),ackley,45,293,567,30
+LDIW (Iter_max=2000),ackley,46,247,566,30
+LDIW (Iter_max=2000),ackley,47,237,561,30
+LDIW (Iter_max=2000),ackley,48,199,535,30
+LDIW (Iter_max=2000),ackley,49,273,577,30
+LDIW (Iter_max=2000),ackley,50,284,558,30
+LDIW (Iter_max=2000),ackley,51,244,549,30
+LDIW (Iter_max=2000),ackley,52,214,652,30
+LDIW (Iter_max=2000),ackley,53,145,586,30
+LDIW (Iter_max=2000),ackley,54,239,540,30
+LDIW (Iter_max=2000),ackley,55,231,528,30
+LDIW (Iter_max=2000),ackley,56,244,542,30
+LDIW (Iter_max=2000),ackley,57,233,511,30
+LDIW (Iter_max=2000),ackley,58,285,523,30
+LDIW (Iter_max=2000),ackley,59,256,656,30
+LDIW (Iter_max=2000),ackley,60,253,562,30
+LDIW (Iter_max=2000),ackley,61,294,558,30
+LDIW (Iter_max=2000),ackley,62,227,570,30
+LDIW (Iter_max=2000),ackley,63,248,494,30
+LDIW (Iter_max=2000),ackley,64,192,552,30
+LDIW (Iter_max=2000),ackley,65,290,476,30
+LDIW (Iter_max=2000),ackley,66,289,496,30
+LDIW (Iter_max=2000),ackley,67,242,569,30
+LDIW (Iter_max=2000),ackley,68,287,513,30
+LDIW (Iter_max=2000),ackley,69,210,572,30
+LDIW (Iter_max=2000),ackley,70,190,556,30
+LDIW (Iter_max=2000),ackley,71,238,552,30
+LDIW (Iter_max=2000),ackley,72,244,552,30
+LDIW (Iter_max=2000),ackley,73,206,533,30
+LDIW (Iter_max=2000),ackley,74,218,493,30
+LDIW (Iter_max=2000),ackley,75,250,536,30
+LDIW (Iter_max=2000),ackley,76,217,573,30
+LDIW (Iter_max=2000),ackley,77,242,535,30
+LDIW (Iter_max=2000),ackley,78,229,533,30
+LDIW (Iter_max=2000),ackley,79,256,493,30
+LDIW (Iter_max=2000),ackley,80,235,540,30
+LDIW (Iter_max=2000),ackley,81,243,563,30
+LDIW (Iter_max=2000),ackley,82,206,565,30
+LDIW (Iter_max=2000),ackley,83,188,531,30
+LDIW (Iter_max=2000),ackley,84,240,545,30
+LDIW (Iter_max=2000),ackley,85,106,579,30
+LDIW (Iter_max=2000),ackley,86,269,592,30
+LDIW (Iter_max=2000),ackley,87,223,565,30
+LDIW (Iter_max=2000),ackley,88,203,577,30
+LDIW (Iter_max=2000),ackley,89,216,559,30
+LDIW (Iter_max=2000),ackley,90,297,567,30
+LDIW (Iter_max=2000),ackley,91,195,600,30
+LDIW (Iter_max=2000),ackley,92,274,526,30
+LDIW (Iter_max=2000),ackley,93,209,527,30
+LDIW (Iter_max=2000),ackley,94,223,543,30
+LDIW (Iter_max=2000),ackley,95,229,489,30
+LDIW (Iter_max=2000),ackley,96,229,543,30
+LDIW (Iter_max=2000),ackley,97,274,608,30
+LDIW (Iter_max=2000),ackley,98,255,520,30
+LDIW (Iter_max=2000),ackley,99,225,556,30
+최종 (w0.3 c1 3 c2 1),sphere,0,8,52,30
+최종 (w0.3 c1 3 c2 1),sphere,1,7,65,30
+최종 (w0.3 c1 3 c2 1),sphere,2,7,36,30
+최종 (w0.3 c1 3 c2 1),sphere,3,5,36,30
+최종 (w0.3 c1 3 c2 1),sphere,4,8,38,30
+최종 (w0.3 c1 3 c2 1),sphere,5,6,34,30
+최종 (w0.3 c1 3 c2 1),sphere,6,6,67,30
+최종 (w0.3 c1 3 c2 1),sphere,7,9,63,30
+최종 (w0.3 c1 3 c2 1),sphere,8,7,38,30
+최종 (w0.3 c1 3 c2 1),sphere,9,8,41,30
+최종 (w0.3 c1 3 c2 1),sphere,10,8,37,30
+최종 (w0.3 c1 3 c2 1),sphere,11,5,45,30
+최종 (w0.3 c1 3 c2 1),sphere,12,10,44,30
+최종 (w0.3 c1 3 c2 1),sphere,13,8,45,30
+최종 (w0.3 c1 3 c2 1),sphere,14,9,68,30
+최종 (w0.3 c1 3 c2 1),sphere,15,8,40,30
+최종 (w0.3 c1 3 c2 1),sphere,16,10,58,30
+최종 (w0.3 c1 3 c2 1),sphere,17,7,46,30
+최종 (w0.3 c1 3 c2 1),sphere,18,10,63,30
+최종 (w0.3 c1 3 c2 1),sphere,19,7,32,30
+최종 (w0.3 c1 3 c2 1),sphere,20,9,41,30
+최종 (w0.3 c1 3 c2 1),sphere,21,9,55,30
+최종 (w0.3 c1 3 c2 1),sphere,22,8,50,30
+최종 (w0.3 c1 3 c2 1),sphere,23,7,48,30
+최종 (w0.3 c1 3 c2 1),sphere,24,9,66,30
+최종 (w0.3 c1 3 c2 1),sphere,25,8,40,30
+최종 (w0.3 c1 3 c2 1),sphere,26,4,45,30
+최종 (w0.3 c1 3 c2 1),sphere,27,10,51,30
+최종 (w0.3 c1 3 c2 1),sphere,28,9,40,30
+최종 (w0.3 c1 3 c2 1),sphere,29,7,45,30
+최종 (w0.3 c1 3 c2 1),sphere,30,9,26,30
+최종 (w0.3 c1 3 c2 1),sphere,31,9,35,30
+최종 (w0.3 c1 3 c2 1),sphere,32,11,64,30
+최종 (w0.3 c1 3 c2 1),sphere,33,8,51,30
+최종 (w0.3 c1 3 c2 1),sphere,34,7,62,30
+최종 (w0.3 c1 3 c2 1),sphere,35,8,41,30
+최종 (w0.3 c1 3 c2 1),sphere,36,9,41,30
+최종 (w0.3 c1 3 c2 1),sphere,37,7,44,30
+최종 (w0.3 c1 3 c2 1),sphere,38,5,50,30
+최종 (w0.3 c1 3 c2 1),sphere,39,6,32,30
+최종 (w0.3 c1 3 c2 1),sphere,40,7,42,30
+최종 (w0.3 c1 3 c2 1),sphere,41,10,34,30
+최종 (w0.3 c1 3 c2 1),sphere,42,10,44,30
+최종 (w0.3 c1 3 c2 1),sphere,43,8,55,30
+최종 (w0.3 c1 3 c2 1),sphere,44,8,63,30
+최종 (w0.3 c1 3 c2 1),sphere,45,7,44,30
+최종 (w0.3 c1 3 c2 1),sphere,46,7,29,30
+최종 (w0.3 c1 3 c2 1),sphere,47,7,44,30
+최종 (w0.3 c1 3 c2 1),sphere,48,7,39,30
+최종 (w0.3 c1 3 c2 1),sphere,49,7,45,30
+최종 (w0.3 c1 3 c2 1),sphere,50,7,48,30
+최종 (w0.3 c1 3 c2 1),sphere,51,8,40,30
+최종 (w0.3 c1 3 c2 1),sphere,52,7,47,30
+최종 (w0.3 c1 3 c2 1),sphere,53,10,55,30
+최종 (w0.3 c1 3 c2 1),sphere,54,8,48,30
+최종 (w0.3 c1 3 c2 1),sphere,55,7,47,30
+최종 (w0.3 c1 3 c2 1),sphere,56,5,43,30
+최종 (w0.3 c1 3 c2 1),sphere,57,5,109,30
+최종 (w0.3 c1 3 c2 1),sphere,58,7,34,30
+최종 (w0.3 c1 3 c2 1),sphere,59,9,78,30
+최종 (w0.3 c1 3 c2 1),sphere,60,11,55,30
+최종 (w0.3 c1 3 c2 1),sphere,61,6,45,30
+최종 (w0.3 c1 3 c2 1),sphere,62,10,48,30
+최종 (w0.3 c1 3 c2 1),sphere,63,8,48,30
+최종 (w0.3 c1 3 c2 1),sphere,64,6,44,30
+최종 (w0.3 c1 3 c2 1),sphere,65,9,51,30
+최종 (w0.3 c1 3 c2 1),sphere,66,9,66,30
+최종 (w0.3 c1 3 c2 1),sphere,67,8,28,30
+최종 (w0.3 c1 3 c2 1),sphere,68,9,38,30
+최종 (w0.3 c1 3 c2 1),sphere,69,7,47,30
+최종 (w0.3 c1 3 c2 1),sphere,70,7,59,30
+최종 (w0.3 c1 3 c2 1),sphere,71,9,64,30
+최종 (w0.3 c1 3 c2 1),sphere,72,10,44,30
+최종 (w0.3 c1 3 c2 1),sphere,73,11,46,30
+최종 (w0.3 c1 3 c2 1),sphere,74,8,27,30
+최종 (w0.3 c1 3 c2 1),sphere,75,8,59,30
+최종 (w0.3 c1 3 c2 1),sphere,76,9,33,30
+최종 (w0.3 c1 3 c2 1),sphere,77,8,44,30
+최종 (w0.3 c1 3 c2 1),sphere,78,4,49,30
+최종 (w0.3 c1 3 c2 1),sphere,79,7,67,30
+최종 (w0.3 c1 3 c2 1),sphere,80,8,59,30
+최종 (w0.3 c1 3 c2 1),sphere,81,9,40,30
+최종 (w0.3 c1 3 c2 1),sphere,82,7,36,30
+최종 (w0.3 c1 3 c2 1),sphere,83,4,45,30
+최종 (w0.3 c1 3 c2 1),sphere,84,8,52,30
+최종 (w0.3 c1 3 c2 1),sphere,85,8,64,30
+최종 (w0.3 c1 3 c2 1),sphere,86,9,41,30
+최종 (w0.3 c1 3 c2 1),sphere,87,9,61,30
+최종 (w0.3 c1 3 c2 1),sphere,88,4,59,30
+최종 (w0.3 c1 3 c2 1),sphere,89,8,30,30
+최종 (w0.3 c1 3 c2 1),sphere,90,7,37,30
+최종 (w0.3 c1 3 c2 1),sphere,91,10,37,30
+최종 (w0.3 c1 3 c2 1),sphere,92,10,54,30
+최종 (w0.3 c1 3 c2 1),sphere,93,8,40,30
+최종 (w0.3 c1 3 c2 1),sphere,94,8,53,30
+최종 (w0.3 c1 3 c2 1),sphere,95,6,44,30
+최종 (w0.3 c1 3 c2 1),sphere,96,6,55,30
+최종 (w0.3 c1 3 c2 1),sphere,97,9,44,30
+최종 (w0.3 c1 3 c2 1),sphere,98,2,54,30
+최종 (w0.3 c1 3 c2 1),sphere,99,8,39,30
+최종 (w0.3 c1 3 c2 1),rastrigin,0,57,599,30
+최종 (w0.3 c1 3 c2 1),rastrigin,1,25,161,30
+최종 (w0.3 c1 3 c2 1),rastrigin,2,31,536,30
+최종 (w0.3 c1 3 c2 1),rastrigin,3,28,231,30
+최종 (w0.3 c1 3 c2 1),rastrigin,4,17,194,30
+최종 (w0.3 c1 3 c2 1),rastrigin,5,15,347,30
+최종 (w0.3 c1 3 c2 1),rastrigin,6,22,360,30
+최종 (w0.3 c1 3 c2 1),rastrigin,7,47,337,30
+최종 (w0.3 c1 3 c2 1),rastrigin,8,234,339,30
+최종 (w0.3 c1 3 c2 1),rastrigin,9,26,288,30
+최종 (w0.3 c1 3 c2 1),rastrigin,10,21,104,30
+최종 (w0.3 c1 3 c2 1),rastrigin,11,20,560,30
+최종 (w0.3 c1 3 c2 1),rastrigin,12,37,188,30
+최종 (w0.3 c1 3 c2 1),rastrigin,13,16,262,30
+최종 (w0.3 c1 3 c2 1),rastrigin,14,16,148,30
+최종 (w0.3 c1 3 c2 1),rastrigin,15,45,228,30
+최종 (w0.3 c1 3 c2 1),rastrigin,16,23,208,30
+최종 (w0.3 c1 3 c2 1),rastrigin,17,38,129,30
+최종 (w0.3 c1 3 c2 1),rastrigin,18,21,129,30
+최종 (w0.3 c1 3 c2 1),rastrigin,19,38,410,30
+최종 (w0.3 c1 3 c2 1),rastrigin,20,42,303,30
+최종 (w0.3 c1 3 c2 1),rastrigin,21,39,285,30
+최종 (w0.3 c1 3 c2 1),rastrigin,22,33,223,30
+최종 (w0.3 c1 3 c2 1),rastrigin,23,24,541,30
+최종 (w0.3 c1 3 c2 1),rastrigin,24,48,396,30
+최종 (w0.3 c1 3 c2 1),rastrigin,25,41,824,30
+최종 (w0.3 c1 3 c2 1),rastrigin,26,24,202,30
+최종 (w0.3 c1 3 c2 1),rastrigin,27,62,282,30
+최종 (w0.3 c1 3 c2 1),rastrigin,28,27,305,30
+최종 (w0.3 c1 3 c2 1),rastrigin,29,30,231,30
+최종 (w0.3 c1 3 c2 1),rastrigin,30,36,155,30
+최종 (w0.3 c1 3 c2 1),rastrigin,31,57,309,30
+최종 (w0.3 c1 3 c2 1),rastrigin,32,19,194,30
+최종 (w0.3 c1 3 c2 1),rastrigin,33,47,291,30
+최종 (w0.3 c1 3 c2 1),rastrigin,34,28,549,30
+최종 (w0.3 c1 3 c2 1),rastrigin,35,28,366,30
+최종 (w0.3 c1 3 c2 1),rastrigin,36,27,174,30
+최종 (w0.3 c1 3 c2 1),rastrigin,37,49,475,30
+최종 (w0.3 c1 3 c2 1),rastrigin,38,30,139,30
+최종 (w0.3 c1 3 c2 1),rastrigin,39,21,535,30
+최종 (w0.3 c1 3 c2 1),rastrigin,40,44,220,30
+최종 (w0.3 c1 3 c2 1),rastrigin,41,22,320,30
+최종 (w0.3 c1 3 c2 1),rastrigin,42,25,276,30
+최종 (w0.3 c1 3 c2 1),rastrigin,43,32,195,30
+최종 (w0.3 c1 3 c2 1),rastrigin,44,37,242,30
+최종 (w0.3 c1 3 c2 1),rastrigin,45,27,289,30
+최종 (w0.3 c1 3 c2 1),rastrigin,46,27,165,30
+최종 (w0.3 c1 3 c2 1),rastrigin,47,47,548,30
+최종 (w0.3 c1 3 c2 1),rastrigin,48,36,315,30
+최종 (w0.3 c1 3 c2 1),rastrigin,49,51,314,30
+최종 (w0.3 c1 3 c2 1),rastrigin,50,16,175,30
+최종 (w0.3 c1 3 c2 1),rastrigin,51,29,253,30
+최종 (w0.3 c1 3 c2 1),rastrigin,52,17,140,30
+최종 (w0.3 c1 3 c2 1),rastrigin,53,52,334,30
+최종 (w0.3 c1 3 c2 1),rastrigin,54,31,202,30
+최종 (w0.3 c1 3 c2 1),rastrigin,55,38,155,30
+최종 (w0.3 c1 3 c2 1),rastrigin,56,24,205,30
+최종 (w0.3 c1 3 c2 1),rastrigin,57,56,280,30
+최종 (w0.3 c1 3 c2 1),rastrigin,58,68,338,30
+최종 (w0.3 c1 3 c2 1),rastrigin,59,38,310,30
+최종 (w0.3 c1 3 c2 1),rastrigin,60,26,159,30
+최종 (w0.3 c1 3 c2 1),rastrigin,61,49,463,30
+최종 (w0.3 c1 3 c2 1),rastrigin,62,36,253,30
+최종 (w0.3 c1 3 c2 1),rastrigin,63,18,144,30
+최종 (w0.3 c1 3 c2 1),rastrigin,64,28,299,30
+최종 (w0.3 c1 3 c2 1),rastrigin,65,33,121,30
+최종 (w0.3 c1 3 c2 1),rastrigin,66,20,283,30
+최종 (w0.3 c1 3 c2 1),rastrigin,67,38,424,30
+최종 (w0.3 c1 3 c2 1),rastrigin,68,31,243,30
+최종 (w0.3 c1 3 c2 1),rastrigin,69,33,234,30
+최종 (w0.3 c1 3 c2 1),rastrigin,70,69,249,30
+최종 (w0.3 c1 3 c2 1),rastrigin,71,34,381,30
+최종 (w0.3 c1 3 c2 1),rastrigin,72,26,174,30
+최종 (w0.3 c1 3 c2 1),rastrigin,73,25,197,30
+최종 (w0.3 c1 3 c2 1),rastrigin,74,18,115,30
+최종 (w0.3 c1 3 c2 1),rastrigin,75,34,406,30
+최종 (w0.3 c1 3 c2 1),rastrigin,76,19,359,30
+최종 (w0.3 c1 3 c2 1),rastrigin,77,52,279,30
+최종 (w0.3 c1 3 c2 1),rastrigin,78,21,528,30
+최종 (w0.3 c1 3 c2 1),rastrigin,79,25,257,30
+최종 (w0.3 c1 3 c2 1),rastrigin,80,21,128,30
+최종 (w0.3 c1 3 c2 1),rastrigin,81,31,498,30
+최종 (w0.3 c1 3 c2 1),rastrigin,82,50,385,30
+최종 (w0.3 c1 3 c2 1),rastrigin,83,28,199,30
+최종 (w0.3 c1 3 c2 1),rastrigin,84,63,224,30
+최종 (w0.3 c1 3 c2 1),rastrigin,85,14,363,30
+최종 (w0.3 c1 3 c2 1),rastrigin,86,69,624,30
+최종 (w0.3 c1 3 c2 1),rastrigin,87,16,201,30
+최종 (w0.3 c1 3 c2 1),rastrigin,88,22,182,30
+최종 (w0.3 c1 3 c2 1),rastrigin,89,20,337,30
+최종 (w0.3 c1 3 c2 1),rastrigin,90,16,243,30
+최종 (w0.3 c1 3 c2 1),rastrigin,91,38,582,30
+최종 (w0.3 c1 3 c2 1),rastrigin,92,24,158,30
+최종 (w0.3 c1 3 c2 1),rastrigin,93,40,465,30
+최종 (w0.3 c1 3 c2 1),rastrigin,94,17,423,30
+최종 (w0.3 c1 3 c2 1),rastrigin,95,45,156,30
+최종 (w0.3 c1 3 c2 1),rastrigin,96,13,251,30
+최종 (w0.3 c1 3 c2 1),rastrigin,97,55,506,30
+최종 (w0.3 c1 3 c2 1),rastrigin,98,27,426,30
+최종 (w0.3 c1 3 c2 1),rastrigin,99,56,439,30
+최종 (w0.3 c1 3 c2 1),ackley,0,23,97,30
+최종 (w0.3 c1 3 c2 1),ackley,1,22,72,30
+최종 (w0.3 c1 3 c2 1),ackley,2,20,62,30
+최종 (w0.3 c1 3 c2 1),ackley,3,23,105,30
+최종 (w0.3 c1 3 c2 1),ackley,4,23,76,30
+최종 (w0.3 c1 3 c2 1),ackley,5,20,82,30
+최종 (w0.3 c1 3 c2 1),ackley,6,21,76,30
+최종 (w0.3 c1 3 c2 1),ackley,7,21,67,30
+최종 (w0.3 c1 3 c2 1),ackley,8,21,62,30
+최종 (w0.3 c1 3 c2 1),ackley,9,22,64,30
+최종 (w0.3 c1 3 c2 1),ackley,10,24,71,30
+최종 (w0.3 c1 3 c2 1),ackley,11,21,63,30
+최종 (w0.3 c1 3 c2 1),ackley,12,23,66,30
+최종 (w0.3 c1 3 c2 1),ackley,13,22,71,30
+최종 (w0.3 c1 3 c2 1),ackley,14,19,75,30
+최종 (w0.3 c1 3 c2 1),ackley,15,23,93,30
+최종 (w0.3 c1 3 c2 1),ackley,16,24,74,30
+최종 (w0.3 c1 3 c2 1),ackley,17,21,66,30
+최종 (w0.3 c1 3 c2 1),ackley,18,21,86,30
+최종 (w0.3 c1 3 c2 1),ackley,19,23,65,30
+최종 (w0.3 c1 3 c2 1),ackley,20,18,69,30
+최종 (w0.3 c1 3 c2 1),ackley,21,21,94,30
+최종 (w0.3 c1 3 c2 1),ackley,22,23,82,30
+최종 (w0.3 c1 3 c2 1),ackley,23,25,56,30
+최종 (w0.3 c1 3 c2 1),ackley,24,17,99,30
+최종 (w0.3 c1 3 c2 1),ackley,25,23,70,30
+최종 (w0.3 c1 3 c2 1),ackley,26,19,86,30
+최종 (w0.3 c1 3 c2 1),ackley,27,21,63,30
+최종 (w0.3 c1 3 c2 1),ackley,28,25,70,30
+최종 (w0.3 c1 3 c2 1),ackley,29,22,79,30
+최종 (w0.3 c1 3 c2 1),ackley,30,19,72,30
+최종 (w0.3 c1 3 c2 1),ackley,31,19,73,30
+최종 (w0.3 c1 3 c2 1),ackley,32,16,76,30
+최종 (w0.3 c1 3 c2 1),ackley,33,23,60,30
+최종 (w0.3 c1 3 c2 1),ackley,34,21,89,30
+최종 (w0.3 c1 3 c2 1),ackley,35,22,86,30
+최종 (w0.3 c1 3 c2 1),ackley,36,25,64,30
+최종 (w0.3 c1 3 c2 1),ackley,37,20,105,30
+최종 (w0.3 c1 3 c2 1),ackley,38,21,92,30
+최종 (w0.3 c1 3 c2 1),ackley,39,23,76,30
+최종 (w0.3 c1 3 c2 1),ackley,40,20,61,30
+최종 (w0.3 c1 3 c2 1),ackley,41,21,82,30
+최종 (w0.3 c1 3 c2 1),ackley,42,20,66,30
+최종 (w0.3 c1 3 c2 1),ackley,43,27,85,30
+최종 (w0.3 c1 3 c2 1),ackley,44,24,66,30
+최종 (w0.3 c1 3 c2 1),ackley,45,18,80,30
+최종 (w0.3 c1 3 c2 1),ackley,46,20,68,30
+최종 (w0.3 c1 3 c2 1),ackley,47,23,104,30
+최종 (w0.3 c1 3 c2 1),ackley,48,24,78,30
+최종 (w0.3 c1 3 c2 1),ackley,49,24,68,30
+최종 (w0.3 c1 3 c2 1),ackley,50,21,90,30
+최종 (w0.3 c1 3 c2 1),ackley,51,23,72,30
+최종 (w0.3 c1 3 c2 1),ackley,52,21,71,30
+최종 (w0.3 c1 3 c2 1),ackley,53,22,67,30
+최종 (w0.3 c1 3 c2 1),ackley,54,22,95,30
+최종 (w0.3 c1 3 c2 1),ackley,55,22,62,30
+최종 (w0.3 c1 3 c2 1),ackley,56,18,103,30
+최종 (w0.3 c1 3 c2 1),ackley,57,22,80,30
+최종 (w0.3 c1 3 c2 1),ackley,58,23,81,30
+최종 (w0.3 c1 3 c2 1),ackley,59,21,104,30
+최종 (w0.3 c1 3 c2 1),ackley,60,22,66,30
+최종 (w0.3 c1 3 c2 1),ackley,61,23,70,30
+최종 (w0.3 c1 3 c2 1),ackley,62,24,75,30
+최종 (w0.3 c1 3 c2 1),ackley,63,21,75,30
+최종 (w0.3 c1 3 c2 1),ackley,64,22,79,30
+최종 (w0.3 c1 3 c2 1),ackley,65,22,65,30
+최종 (w0.3 c1 3 c2 1),ackley,66,20,86,30
+최종 (w0.3 c1 3 c2 1),ackley,67,19,72,30
+최종 (w0.3 c1 3 c2 1),ackley,68,22,56,30
+최종 (w0.3 c1 3 c2 1),ackley,69,20,72,30
+최종 (w0.3 c1 3 c2 1),ackley,70,18,82,30
+최종 (w0.3 c1 3 c2 1),ackley,71,22,83,30
+최종 (w0.3 c1 3 c2 1),ackley,72,23,77,30
+최종 (w0.3 c1 3 c2 1),ackley,73,24,140,30
+최종 (w0.3 c1 3 c2 1),ackley,74,21,74,30
+최종 (w0.3 c1 3 c2 1),ackley,75,22,86,30
+최종 (w0.3 c1 3 c2 1),ackley,76,22,57,30
+최종 (w0.3 c1 3 c2 1),ackley,77,25,77,30
+최종 (w0.3 c1 3 c2 1),ackley,78,20,72,30
+최종 (w0.3 c1 3 c2 1),ackley,79,24,97,30
+최종 (w0.3 c1 3 c2 1),ackley,80,19,76,30
+최종 (w0.3 c1 3 c2 1),ackley,81,22,69,30
+최종 (w0.3 c1 3 c2 1),ackley,82,23,60,30
+최종 (w0.3 c1 3 c2 1),ackley,83,19,77,30
+최종 (w0.3 c1 3 c2 1),ackley,84,20,73,30
+최종 (w0.3 c1 3 c2 1),ackley,85,24,83,30
+최종 (w0.3 c1 3 c2 1),ackley,86,21,65,30
+최종 (w0.3 c1 3 c2 1),ackley,87,24,83,30
+최종 (w0.3 c1 3 c2 1),ackley,88,20,98,30
+최종 (w0.3 c1 3 c2 1),ackley,89,19,80,30
+최종 (w0.3 c1 3 c2 1),ackley,90,25,78,30
+최종 (w0.3 c1 3 c2 1),ackley,91,20,63,30
+최종 (w0.3 c1 3 c2 1),ackley,92,20,70,30
+최종 (w0.3 c1 3 c2 1),ackley,93,19,71,30
+최종 (w0.3 c1 3 c2 1),ackley,94,22,75,30
+최종 (w0.3 c1 3 c2 1),ackley,95,19,64,30
+최종 (w0.3 c1 3 c2 1),ackley,96,20,90,30
+최종 (w0.3 c1 3 c2 1),ackley,97,20,74,30
+최종 (w0.3 c1 3 c2 1),ackley,98,21,72,30
+최종 (w0.3 c1 3 c2 1),ackley,99,22,63,30
