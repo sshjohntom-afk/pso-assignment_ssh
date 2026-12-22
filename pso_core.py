@@ -56,16 +56,16 @@ FUNCTIONS = {
 # =====================================================================
 
 DEFAULT_PARAMS = dict(
-    n_particles=30,        # 임시값 (2단계에서 확정)
-    n_iter=200,            # 임시값 (2단계에서 확정)
+    n_particles=30,        # 입자 수
+    n_iter=200,            # 라운드 수 (실험에서는 2000으로 바꿔서 사용)
     w=0.5,                 # 과제 기본값
     c1=1.5,                # 과제 기본값
     c2=1.5,                # 과제 기본값
     w_schedule="fixed",    # "fixed" 또는 "ldiw"
     w_max=0.9,             # LDIW 시작값
     w_min=0.4,             # LDIW 끝값
-    boundary="clip_v0",    # "clip", "clip_v0", "clip_reflect", "reflect" (일단 clip_v0로 고정, 근거 보강 예정)
-    v_max_ratio=None,      # None이면 속도 상한 없음, 숫자면 범위 × 비율 (일단 없음으로 고정, 근거 보강 예정)
+    boundary="clip_v0",    # 범위를 벗어나면 경계로 되돌리고 속도는 0
+    v_max_ratio=None,      # None이면 속도 상한 없음
 )
 
 SUCCESS_THRESHOLD = 1e-4   # f < 1e-4 이면 성공
