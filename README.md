@@ -58,6 +58,7 @@ python plot_results.py
 python plot_exp3.py
 python animate.py
 python animate_3d.py
+python animate_all.py
 ```
 
 그림은 `results/figures/`에 저장됩니다.
@@ -71,6 +72,7 @@ python animate_3d.py
 | `exp_*.py` | 실험별 조건 |
 | `plot_*.py` | 저장된 결과로 그래프 그리기 |
 | `animate.py`, `animate_3d.py` | 입자 움직임 애니메이션 |
+| `animate_all.py` | 부록: 입자 30개가 모두 바닥에 모이는 애니메이션 (ω 0.9와 LDIW 비교) |
 
 `pso_core.py`는 고정해 두고, 실험 파일에서 불러와 파라미터만 바꿔 사용합니다.
 
