@@ -8,6 +8,11 @@ PSO를 numpy로 직접 구현해 세 함수의 최솟값(0, 0) / f = 0을 찾고
 - **빠르기**: 성공할 때까지 걸린 라운드 수 (성공한 seed만의 평균)
 - **성공**: 입자 30개 중 하나라도 f < 0.0001인 곳을 찾으면 성공
 
+## 발표자료
+
+- [피그마 원본 보기](https://www.figma.com/design/TiDujn1L0cz6kTOUthMmWw) (보기 전용, 36쪽)
+- [발표 화면으로 보기](https://www.figma.com/proto/TiDujn1L0cz6kTOUthMmWw?page-id=0%3A1&node-id=1-2&scaling=contain) (28, 30, 36쪽의 애니메이션이 움직이고, 방향키로 넘길 수 있습니다)
+
 ## 실행 방법
 
 ### 1. 환경 만들기
